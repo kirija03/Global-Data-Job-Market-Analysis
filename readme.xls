@@ -1,0 +1,51 @@
+# Global Data Job Market Analysis
+
+## Project Overview
+An Excel-based data analytics project exploring global data job market trends, job demand, hiring patterns, and salary information using real-world job posting data.
+
+The goal of this project is to understand which data roles appear most frequently, how hiring activity varies over time, which companies post the most opportunities, and how salary information varies across roles.
+
+## Tools Used
+- Microsoft Excel
+- Excel formulas and functions
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Interactive dashboard
+
+## Dataset
+- **Source:** [Luke Barousse – Data Jobs Dataset](https://huggingface.co/datasets/lukebarousse/data_jobs)
+- **Records analysed:** 32,672 job postings
+- **Columns:** 16
+
+The original dataset is provided by Luke Barousse. Please refer to the source for dataset details and licensing information.
+
+## Dashboard Preview
+
+![Global Data Job Market Analysis Dashboard](Dashboard_Preview.png)
+
+## Key Findings
+
+1. **Most frequently posted role:** Data Analyst, with 9,606 job postings.
+2. **Monthly hiring trend:** August recorded the highest number of postings, while November recorded the lowest.
+3. **Top hiring company:** Booz Allen Hamilton, with 380 job postings.
+4. **Country-wise demand:** The United States accounted for 25,141 job postings, approximately 76.95% of the dataset.
+5. **Salary analysis:** Senior Data Scientist recorded the highest average annual salary in the dataset (USD).
+
+## Project Structure
+- `Global_Data_Job_Market_Analysis.xlsx` – Excel workbook containing the raw data, Pivot Tables, charts, and interactive dashboard.
+- `Dashboard_Preview.png` – Dashboard screenshot.
+
+## What I Learned
+Through this project, I practised:
+- Analysing a large dataset using Excel.
+- Applying formulas and functions to explore data.
+- Creating Pivot Tables and Pivot Charts.
+- Identifying trends and patterns.
+- Building an interactive dashboard using slicers.
+- Communicating findings through data visualisation.
+
+## Acknowledgement
+Dataset credit: Luke Barousse – [Data Jobs Dataset](https://huggingface.co/datasets/lukebarousse/data_jobs).
+
+This project is an independent learning project created for practising and demonstrating Excel data analytics skills.
